@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Users Card</title>
+    <style>
+      html{
+        margin: 0;
+        padding: 0;
+      }
+      #main-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      #user-container1 {
+        border: 2px solid black;
+        height: 360px;
+        width: 250px;
+        box-sizing: border-box;
+      }
+      .card-header{
+        background-color: #f15a24;
+        color: white;
+        text-align: center;
+        height: 135px;
+      }
+      .card-header h2{
+        margin: 0;
+        padding: 5px;
+      }
+      .card-header h5{
+        margin:0;
+      }
+      .image-contaner{
+        margin-top: -45px;
+        height: 95px;
+        width: 105px;
+        margin-right: auto;
+        margin-left: auto;
+      }
+      .image-contaner img{
+        border: 2px solid black;
+        border-radius: 50%;
+        height: 100%;
+        width: 100%;
+        object-fit: fill;
+      }
+      .student-info h4{
+        text-align: center;
+        color: #f15a24;
+        font-weight: bolder;
+        font-size: larger;
+        margin-top: 10px;
+        margin-bottom: 0;
+      }
+      .last-card-section{
+        background-color: #f15a24;
+        height: 24px;
+      }
+      .last-card-section p{
+         margin: 0; 
+         padding: 2px;
+         color: white;    
+         }
+      #user-container2 {
+        border: 2px solid black;
+        height: 200px;
+        width: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center; color: brown">Students ID Card</h1>
+    <main id="main-container">
+      <div id="user-container1">
+        <div class="card-header">
+          <h2>Public Higher SEC. School</h2>
+          <h5>Morang, BRT-04 | Estd. 2059</h5>
+        </div>
+        <div class="image-contaner">
+          <img src="images.jpeg" alt="person">
+        </div>
+        <div class="student-info">
+          <h4>JOHN DOE</h4>
+          <div style="display: flex; height: 20px; gap: 55px; margin: 0 20px;">
+            <p style="font-weight: bold;">ID</p>
+            <p>:  1</p>
+          </div>
+          <div style="display: flex;height: 20px; gap: 32px;margin: 0 20px;">
+            <p style="font-weight: bold;">Email</p>
+            <p>:  john@gmail.com</p>
+          </div>
+          <div style="display: flex; height: 20px; gap: 30px; margin: 0 20px;">
+            <p style="font-weight: bold;">Phone</p>
+            <p >: 1-570-236-7033</p>
+          </div>
+          <div style="display: flex; height: 55px; gap: 20px; margin: 0 20px;">
+            <p style="font-weight: bold;">Address</p>
+            <p>: kilcoole,new road-7682</p>
+          </div>
+        </div>
+        <div class="last-card-section">
+          <p>If found please return it to the school.</p>
+        </div>
+      </div>
+    </main>
+    <script>
+      let users = [
+        {
+          address: {
+            geolocation: {
+              lat: "-37.3159",
+              long: "81.1496",
+            },
+            city: "kilcoole",
+            street: "new road",
+            number: 7682,
+            zipcode: "12926-3874",
+          },
+          id: 1,
+          email: "john@gmail.com",
+          username: "johnd",
+          password: "m38rmF$",
+          name: {
+            firstname: "john",
+            lastname: "doe",
+          },
+          phone: "1-570-236-7033",
+          __v: 0,
+        },
+        {
+          address: {
+            geolocation: {
+              lat: "-37.3159",
+              long: "81.1496",
+            },
+            city: "kilcoole",
+            street: "Lovers Ln",
+            number: 7267,
+            zipcode: "12926-3874",
+          },
+          id: 2,
+          email: "morrison@gmail.com",
+          username: "mor_2314",
+          password: "83r5^_",
+          name: {
+            firstname: "david",
+            lastname: "morrison",
+          },
+          phone: "1-570-236-7033",
+          __v: 0,
+        },
+      ];
+
+    //   let studentsCard = document.getElementById("user-container1");
+    //  function getUserData(data){
+    //     let student_info = data.map(function(student){
+    //         return ``
+    //     });
+    //     return `${student_info.join(" ")}`;
+    //  }
+    //  studentsCard.innerHTML =getUserData(users);
+    </script>
+  </body>
+</html>
